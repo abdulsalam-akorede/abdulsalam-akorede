@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Abdulsalam Oke 👋
 
-<!--
-**abdulsalam-akorede/abdulsalam-akorede** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Development student at BYU-Idaho, based in Lagos, Nigeria. My background in data entry and data quality taught me to care about accuracy, and I'm now learning to build tools that make that kind of work easier.
 
-Here are some ideas to get you started:
+## Skills
+- **Languages:** Python, HTML, CSS, JavaScript
+- **Tools:** Git, GitHub
+- **Strengths:** Data quality, metadata auditing, attention to detail
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Olam's Apparel Website](https://abdulsalam-akorede.github.io/wdd131/Olams-apparel/index.html): a website for an apparel brand, with Home, About and Contact pages
+- [Examination Ranking System](https://abdulsalam-akorede.github.io/wdd131/Portfolio/ranking-demo.html): calculates results, ranks students and reports class statistics (Python)
+
+## Currently working on
+- Smart Contact Book, a Python contact management app
+- Improving my JavaScript
+- Building my portfolio website
+
+## Open to
+Remote opportunities in software development, data entry and virtual assistance.
